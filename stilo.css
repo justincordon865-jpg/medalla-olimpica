@@ -1,0 +1,26 @@
+table,tr,td{
+border: 2px solid black;
+border-collapse: collapse;
+}
+
+
+tr,td{
+padding: 25px;
+    text-align: center;
+    width: 5%;
+    height: 200px; ;}
+    #c1{
+        background-color: blueviolet;
+    }
+    #c2{
+        background-color: darkgoldenrod;
+    }
+    #c3{
+        background-color: coral;
+    }
+    #c4{
+        background-color: blue;
+    }
+    #c5{
+        background-color: lightpink;
+    }
